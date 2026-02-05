@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:28:14.434Z",
+  "generated_at": "2026-12-03T17:28:17.548Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -104,6 +104,32 @@
       "last_pushed_at": "2026-02-04T04:06:34.063Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2026-02-05T05:55:51.496Z",
+      "last_pushed_at": "2026-02-05T05:55:51.496Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:10": {
+      "kind": "problem",
+      "id": "10",
+      "title": "Calculate Covariance Matrix",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/10",
+      "path": "problems/0010-calculate-covariance-matrix",
+      "first_solved_at": "2026-02-05T18:06:41.589Z",
+      "last_pushed_at": "2026-02-05T18:06:41.589Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
