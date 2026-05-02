@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:28:43.222Z",
+  "generated_at": "2026-12-03T17:28:46.479Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -234,6 +234,32 @@
       "last_pushed_at": "2026-02-19T05:57:07.076Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-05-02T00:24:53.056Z",
+      "last_pushed_at": "2026-05-02T00:24:53.056Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:23": {
+      "kind": "problem",
+      "id": "23",
+      "title": "Softmax Activation Function Implementation ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/23",
+      "path": "problems/0023-softmax-activation-function-implementation",
+      "first_solved_at": "2026-05-02T19:33:48.400Z",
+      "last_pushed_at": "2026-05-02T19:33:48.400Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
