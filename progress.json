@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:28:52.685Z",
+  "generated_at": "2026-12-03T17:28:55.348Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -286,6 +286,45 @@
       "last_pushed_at": "2026-05-12T14:53:52.474Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:29": {
+      "kind": "problem",
+      "id": "29",
+      "title": "Random Shuffle of Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/29",
+      "path": "problems/0029-random-shuffle-of-dataset",
+      "first_solved_at": "2026-05-13T04:02:20.793Z",
+      "last_pushed_at": "2026-05-13T04:02:20.793Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:30": {
+      "kind": "problem",
+      "id": "30",
+      "title": "Batch Iterator for Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/30",
+      "path": "problems/0030-batch-iterator-for-dataset",
+      "first_solved_at": "2026-05-13T15:05:55.618Z",
+      "last_pushed_at": "2026-05-13T15:05:55.618Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:34": {
+      "kind": "problem",
+      "id": "34",
+      "title": "One-Hot Encoding of Nominal Values",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/34",
+      "path": "problems/0034-one-hot-encoding-of-nominal-values",
+      "first_solved_at": "2026-05-13T15:54:55.768Z",
+      "last_pushed_at": "2026-05-13T15:54:55.768Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
