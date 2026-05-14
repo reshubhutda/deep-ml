@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:28:55.348Z",
+  "generated_at": "2026-12-03T17:28:58.401Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -325,6 +325,58 @@
       "last_pushed_at": "2026-05-13T15:54:55.768Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:39": {
+      "kind": "problem",
+      "id": "39",
+      "title": "Implementation of Log Softmax Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/39",
+      "path": "problems/0039-implementation-of-log-softmax-function",
+      "first_solved_at": "2026-05-14T01:06:27.170Z",
+      "last_pushed_at": "2026-05-14T01:06:27.170Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:35": {
+      "kind": "problem",
+      "id": "35",
+      "title": "Convert Vector to Diagonal Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/35",
+      "path": "problems/0035-convert-vector-to-diagonal-matrix",
+      "first_solved_at": "2026-05-14T01:17:13.085Z",
+      "last_pushed_at": "2026-05-14T01:17:13.085Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:36": {
+      "kind": "problem",
+      "id": "36",
+      "title": "Calculate Accuracy Score",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/36",
+      "path": "problems/0036-calculate-accuracy-score",
+      "first_solved_at": "2026-05-14T01:28:48.229Z",
+      "last_pushed_at": "2026-05-14T01:28:48.229Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:42": {
+      "kind": "problem",
+      "id": "42",
+      "title": "Implement ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/42",
+      "path": "problems/0042-implement-relu-activation-function",
+      "first_solved_at": "2026-05-14T23:01:18.234Z",
+      "last_pushed_at": "2026-05-14T23:01:18.234Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
