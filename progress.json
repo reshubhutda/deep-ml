@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:04.849Z",
+  "generated_at": "2026-12-03T17:29:08.448Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -440,6 +440,32 @@
       "path": "problems/0052-implement-recall-metric-in-binary-classification",
       "first_solved_at": "2026-05-16T21:06:23.952Z",
       "last_pushed_at": "2026-05-16T21:06:23.952Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:56": {
+      "kind": "problem",
+      "id": "56",
+      "title": "KL Divergence Between Two Normal Distributions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/56",
+      "path": "problems/0056-kl-divergence-between-two-normal-distributions",
+      "first_solved_at": "2026-05-17T18:10:56.763Z",
+      "last_pushed_at": "2026-05-17T18:10:56.763Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:61": {
+      "kind": "problem",
+      "id": "61",
+      "title": "Implement F-Score Calculation for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/61",
+      "path": "problems/0061-implement-f-score-calculation-for-binary-classification",
+      "first_solved_at": "2026-05-17T18:58:59.828Z",
+      "last_pushed_at": "2026-05-17T18:58:59.828Z",
       "language": "python",
       "lines": 19
     }
