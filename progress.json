@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:14.709Z",
+  "generated_at": "2026-12-03T17:29:17.817Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -494,6 +494,32 @@
       "last_pushed_at": "2026-05-19T03:07:57.284Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:66": {
+      "kind": "problem",
+      "id": "66",
+      "title": "Implement Orthogonal Projection of a Vector onto a Line",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/66",
+      "path": "problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line",
+      "first_solved_at": "2026-05-20T04:17:15.792Z",
+      "last_pushed_at": "2026-05-20T04:17:15.792Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:70": {
+      "kind": "problem",
+      "id": "70",
+      "title": "Calculate Image Brightness",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/70",
+      "path": "problems/0070-calculate-image-brightness",
+      "first_solved_at": "2026-05-20T22:39:11.216Z",
+      "last_pushed_at": "2026-05-20T22:39:11.216Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
