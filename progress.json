@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:17.817Z",
+  "generated_at": "2026-12-03T17:29:20.939Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -520,6 +520,45 @@
       "last_pushed_at": "2026-05-20T22:39:11.216Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:881": {
+      "kind": "problem",
+      "id": "881",
+      "title": "Reshape and Transpose a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/881",
+      "path": "problems/0881-reshape-and-transpose-a-tensor",
+      "first_solved_at": "2026-05-21T04:39:20.432Z",
+      "last_pushed_at": "2026-05-21T04:39:20.432Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:882": {
+      "kind": "problem",
+      "id": "882",
+      "title": "Add a Bias Vector to a Batch via Broadcasting",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/882",
+      "path": "problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting",
+      "first_solved_at": "2026-05-21T04:45:27.752Z",
+      "last_pushed_at": "2026-05-21T04:45:27.752Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:883": {
+      "kind": "problem",
+      "id": "883",
+      "title": "Implement a Linear Layer Forward Pass with Matrix Multiplication",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/883",
+      "path": "problems/0883-implement-a-linear-layer-forward-pass-with-matrix-multiplication",
+      "first_solved_at": "2026-05-21T17:04:34.386Z",
+      "last_pushed_at": "2026-05-21T17:04:34.386Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
