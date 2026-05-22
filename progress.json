@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:20.939Z",
+  "generated_at": "2026-12-03T17:29:24.459Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -559,6 +559,32 @@
       "last_pushed_at": "2026-05-21T17:04:34.386Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:884": {
+      "kind": "problem",
+      "id": "884",
+      "title": "Compute a Gradient with PyTorch Autograd",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/884",
+      "path": "problems/0884-compute-a-gradient-with-pytorch-autograd",
+      "first_solved_at": "2026-05-22T01:51:03.911Z",
+      "last_pushed_at": "2026-05-22T01:51:03.911Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:885": {
+      "kind": "problem",
+      "id": "885",
+      "title": "Build a Linear Regression Model with nn.Module",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/885",
+      "path": "problems/0885-build-a-linear-regression-model-with-nn-module",
+      "first_solved_at": "2026-05-22T20:07:46.325Z",
+      "last_pushed_at": "2026-05-22T20:07:46.325Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
