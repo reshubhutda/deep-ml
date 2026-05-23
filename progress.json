@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:24.459Z",
+  "generated_at": "2026-12-03T17:29:27.446Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -583,6 +583,32 @@
       "path": "problems/0885-build-a-linear-regression-model-with-nn-module",
       "first_solved_at": "2026-05-22T20:07:46.325Z",
       "last_pushed_at": "2026-05-22T20:07:46.325Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:886": {
+      "kind": "problem",
+      "id": "886",
+      "title": "Run One Training Step: Forward, Loss, Backward, Optimizer",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/886",
+      "path": "problems/0886-run-one-training-step-forward-loss-backward-optimizer",
+      "first_solved_at": "2026-05-23T02:56:00.915Z",
+      "last_pushed_at": "2026-05-23T02:56:00.915Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:71": {
+      "kind": "problem",
+      "id": "71",
+      "title": "Calculate Root Mean Square Error (RMSE)",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/71",
+      "path": "problems/0071-calculate-root-mean-square-error-rmse",
+      "first_solved_at": "2026-05-23T23:44:40.788Z",
+      "last_pushed_at": "2026-05-23T23:44:40.788Z",
       "language": "python",
       "lines": 12
     }
