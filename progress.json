@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:27.446Z",
+  "generated_at": "2026-12-03T17:29:30.714Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -609,6 +609,32 @@
       "path": "problems/0071-calculate-root-mean-square-error-rmse",
       "first_solved_at": "2026-05-23T23:44:40.788Z",
       "last_pushed_at": "2026-05-23T23:44:40.788Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:887": {
+      "kind": "problem",
+      "id": "887",
+      "title": "Build an MLP with nn.Sequential",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/887",
+      "path": "problems/0887-build-an-mlp-with-nn-sequential",
+      "first_solved_at": "2026-05-24T17:04:43.515Z",
+      "last_pushed_at": "2026-05-24T17:04:43.515Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:69": {
+      "kind": "problem",
+      "id": "69",
+      "title": "Calculate R-squared for Regression Analysis",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/69",
+      "path": "problems/0069-calculate-r-squared-for-regression-analysis",
+      "first_solved_at": "2026-05-24T22:22:44.707Z",
+      "last_pushed_at": "2026-05-24T22:22:44.707Z",
       "language": "python",
       "lines": 12
     }
