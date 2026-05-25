@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:30.714Z",
+  "generated_at": "2026-12-03T17:29:33.554Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -637,6 +637,32 @@
       "last_pushed_at": "2026-05-24T22:22:44.707Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:72": {
+      "kind": "problem",
+      "id": "72",
+      "title": "Calculate Jaccard Index for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/72",
+      "path": "problems/0072-calculate-jaccard-index-for-binary-classification",
+      "first_solved_at": "2026-05-25T03:25:39.798Z",
+      "last_pushed_at": "2026-05-25T03:25:39.798Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:73": {
+      "kind": "problem",
+      "id": "73",
+      "title": "Calculate Dice Score for Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/73",
+      "path": "problems/0073-calculate-dice-score-for-classification",
+      "first_solved_at": "2026-05-25T22:06:05.534Z",
+      "last_pushed_at": "2026-05-25T22:06:05.534Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
