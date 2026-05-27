@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:36.737Z",
+  "generated_at": "2026-12-03T17:29:39.914Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -715,6 +715,32 @@
       "last_pushed_at": "2026-05-26T20:29:17.719Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:880": {
+      "kind": "problem",
+      "id": "880",
+      "title": "Create a Float Tensor from a Python List",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/880",
+      "path": "problems/0880-create-a-float-tensor-from-a-python-list",
+      "first_solved_at": "2026-05-27T02:55:07.849Z",
+      "last_pushed_at": "2026-05-27T02:55:07.849Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:888": {
+      "kind": "problem",
+      "id": "888",
+      "title": "Save and Load Model Weights with state_dict",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/888",
+      "path": "problems/0888-save-and-load-model-weights-with-state-dict",
+      "first_solved_at": "2026-05-27T15:12:55.957Z",
+      "last_pushed_at": "2026-05-27T15:12:55.957Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
