@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:43.425Z",
+  "generated_at": "2026-12-03T17:29:46.473Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -754,6 +754,32 @@
       "last_pushed_at": "2026-05-28T23:14:25.157Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:93": {
+      "kind": "problem",
+      "id": "93",
+      "title": "Calculate Mean Absolute Error (MAE)",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/93",
+      "path": "problems/0093-calculate-mean-absolute-error-mae",
+      "first_solved_at": "2026-05-29T12:36:20.906Z",
+      "last_pushed_at": "2026-05-29T12:36:20.906Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:104": {
+      "kind": "problem",
+      "id": "104",
+      "title": "Binary Classification with Logistic Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/104",
+      "path": "problems/0104-binary-classification-with-logistic-regression",
+      "first_solved_at": "2026-05-29T21:20:07.472Z",
+      "last_pushed_at": "2026-05-29T21:20:07.472Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
