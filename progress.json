@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:49.501Z",
+  "generated_at": "2026-12-03T17:29:52.860Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -819,6 +819,32 @@
       "last_pushed_at": "2026-05-30T21:55:04.189Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:908": {
+      "kind": "problem",
+      "id": "908",
+      "title": "Implement LayerNorm from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/908",
+      "path": "problems/0908-implement-layernorm-from-scratch",
+      "first_solved_at": "2026-05-31T03:58:33.517Z",
+      "last_pushed_at": "2026-05-31T03:58:33.517Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:910": {
+      "kind": "problem",
+      "id": "910",
+      "title": "Cosine LR Schedule with Linear Warmup",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/910",
+      "path": "problems/0910-cosine-lr-schedule-with-linear-warmup",
+      "first_solved_at": "2026-05-31T18:44:16.701Z",
+      "last_pushed_at": "2026-05-31T18:44:16.701Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
