@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:29:59.973Z",
+  "generated_at": "2026-12-03T17:30:02.973Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -871,6 +871,19 @@
       "last_pushed_at": "2026-06-02T20:03:01.769Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:913": {
+      "kind": "problem",
+      "id": "913",
+      "title": "Early Stopping with Patience",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/913",
+      "path": "problems/0913-early-stopping-with-patience",
+      "first_solved_at": "2026-06-03T01:12:50.924Z",
+      "last_pushed_at": "2026-06-03T01:12:50.924Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
