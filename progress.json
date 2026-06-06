@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:09.901Z",
+  "generated_at": "2026-12-03T17:30:13.132Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -910,6 +910,19 @@
       "last_pushed_at": "2026-06-05T13:34:31.222Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:141": {
+      "kind": "problem",
+      "id": "141",
+      "title": "Shift and Scale Array to Target Range",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/141",
+      "path": "problems/0141-shift-and-scale-array-to-target-range",
+      "first_solved_at": "2026-06-06T15:01:34.232Z",
+      "last_pushed_at": "2026-06-06T15:01:34.232Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
