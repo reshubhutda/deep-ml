@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:16.224Z",
+  "generated_at": "2026-12-03T17:30:19.200Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -936,6 +936,32 @@
       "last_pushed_at": "2026-06-07T13:27:53.863Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:356": {
+      "kind": "problem",
+      "id": "356",
+      "title": "Label Encoding for Ordinal Variables",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/356",
+      "path": "problems/0356-label-encoding-for-ordinal-variables",
+      "first_solved_at": "2026-06-08T16:20:34.342Z",
+      "last_pushed_at": "2026-06-08T16:20:34.342Z",
+      "language": "python",
+      "lines": 23
+    },
+    "problem:355": {
+      "kind": "problem",
+      "id": "355",
+      "title": "Outlier Detection and Removal Using IQR Method",
+      "difficulty": "medium",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/355",
+      "path": "problems/0355-outlier-detection-and-removal-using-iqr-method",
+      "first_solved_at": "2026-06-08T23:08:18.533Z",
+      "last_pushed_at": "2026-06-08T23:08:18.533Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
