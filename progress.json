@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:24.945Z",
+  "generated_at": "2026-12-03T17:30:28.001Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1001,6 +1001,32 @@
       "last_pushed_at": "2026-06-11T13:33:14.745Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:188": {
+      "kind": "problem",
+      "id": "188",
+      "title": "Gradient Checkpointing",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/188",
+      "path": "problems/0188-gradient-checkpointing",
+      "first_solved_at": "2026-06-12T14:18:21.097Z",
+      "last_pushed_at": "2026-06-12T14:18:21.097Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:198": {
+      "kind": "problem",
+      "id": "198",
+      "title": "Implement Weight Decay as L2 Regularization",
+      "difficulty": "easy",
+      "category": "Regularization",
+      "url": "https://www.deep-ml.com/problems/198",
+      "path": "problems/0198-implement-weight-decay-as-l2-regularization",
+      "first_solved_at": "2026-06-12T21:18:02.207Z",
+      "last_pushed_at": "2026-06-12T21:18:02.207Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
