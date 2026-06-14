@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:28.001Z",
+  "generated_at": "2026-12-03T17:30:30.807Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1027,6 +1027,32 @@
       "last_pushed_at": "2026-06-12T21:18:02.207Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:282": {
+      "kind": "problem",
+      "id": "282",
+      "title": "Calculate SVM Margin Width",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/282",
+      "path": "problems/0282-calculate-svm-margin-width",
+      "first_solved_at": "2026-06-14T14:10:14.804Z",
+      "last_pushed_at": "2026-06-14T14:10:14.804Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:283": {
+      "kind": "problem",
+      "id": "283",
+      "title": "Implement Hinge Loss for SVM",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/283",
+      "path": "problems/0283-implement-hinge-loss-for-svm",
+      "first_solved_at": "2026-06-14T14:50:06.162Z",
+      "last_pushed_at": "2026-06-14T14:50:06.162Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
