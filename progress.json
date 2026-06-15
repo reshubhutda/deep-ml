@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:30.807Z",
+  "generated_at": "2026-12-03T17:30:33.710Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1053,6 +1053,32 @@
       "last_pushed_at": "2026-06-14T14:50:06.162Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:305": {
+      "kind": "problem",
+      "id": "305",
+      "title": "Implement Hard Voting Classifier",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/305",
+      "path": "problems/0305-implement-hard-voting-classifier",
+      "first_solved_at": "2026-06-15T16:44:50.095Z",
+      "last_pushed_at": "2026-06-15T16:44:50.095Z",
+      "language": "python",
+      "lines": 24
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-06-15T22:50:01.691Z",
+      "last_pushed_at": "2026-06-15T22:50:01.691Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
