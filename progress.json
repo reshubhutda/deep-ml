@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:40.174Z",
+  "generated_at": "2026-12-03T17:30:43.794Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1118,6 +1118,19 @@
       "last_pushed_at": "2026-06-18T16:01:28.743Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:434": {
+      "kind": "problem",
+      "id": "434",
+      "title": "Prefix Cache Hit Rate Calculator",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/434",
+      "path": "problems/0434-prefix-cache-hit-rate-calculator",
+      "first_solved_at": "2026-06-22T16:30:07.368Z",
+      "last_pushed_at": "2026-06-22T16:30:07.368Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
