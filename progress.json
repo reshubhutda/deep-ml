@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:43.794Z",
+  "generated_at": "2026-12-03T17:30:46.908Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1131,6 +1131,19 @@
       "last_pushed_at": "2026-06-22T16:30:07.368Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:508": {
+      "kind": "problem",
+      "id": "508",
+      "title": "Quality Filtering with Rejection Sampling",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/508",
+      "path": "problems/0508-quality-filtering-with-rejection-sampling",
+      "first_solved_at": "2026-06-24T00:39:46.757Z",
+      "last_pushed_at": "2026-06-24T00:39:46.757Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
