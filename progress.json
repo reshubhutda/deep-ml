@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:46.908Z",
+  "generated_at": "2026-12-03T17:30:50.212Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1144,6 +1144,32 @@
       "last_pushed_at": "2026-06-24T00:39:46.757Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:679": {
+      "kind": "problem",
+      "id": "679",
+      "title": "RL Training Experiment Tracking",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/679",
+      "path": "problems/0679-rl-training-experiment-tracking",
+      "first_solved_at": "2026-06-25T03:08:18.399Z",
+      "last_pushed_at": "2026-06-25T03:08:18.399Z",
+      "language": "python",
+      "lines": 39
+    },
+    "problem:708": {
+      "kind": "problem",
+      "id": "708",
+      "title": "Bernoulli Masking Schedule for Masked Token Prediction",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/708",
+      "path": "problems/0708-bernoulli-masking-schedule-for-masked-token-prediction",
+      "first_solved_at": "2026-06-25T15:24:20.708Z",
+      "last_pushed_at": "2026-06-25T15:24:20.708Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
