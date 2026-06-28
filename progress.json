@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:53.202Z",
+  "generated_at": "2026-12-03T17:30:56.433Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1183,6 +1183,19 @@
       "last_pushed_at": "2026-06-27T15:11:37.939Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:722": {
+      "kind": "problem",
+      "id": "722",
+      "title": "Data Collection from Procedurally Generated RL Environments",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/722",
+      "path": "problems/0722-data-collection-from-procedurally-generated-rl-environments",
+      "first_solved_at": "2026-06-28T14:24:15.786Z",
+      "last_pushed_at": "2026-06-28T14:24:15.786Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
