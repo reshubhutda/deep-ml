@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:56.433Z",
+  "generated_at": "2026-12-03T17:30:59.519Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1196,6 +1196,19 @@
       "last_pushed_at": "2026-06-28T14:24:15.786Z",
       "language": "python",
       "lines": 32
+    },
+    "problem:768": {
+      "kind": "problem",
+      "id": "768",
+      "title": "Rejection Sampling Best-of-K Selection",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/768",
+      "path": "problems/0768-rejection-sampling-best-of-k-selection",
+      "first_solved_at": "2026-06-29T22:08:06.353Z",
+      "last_pushed_at": "2026-06-29T22:08:06.353Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
