@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:30:59.519Z",
+  "generated_at": "2026-12-03T17:31:02.145Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1209,6 +1209,19 @@
       "last_pushed_at": "2026-06-29T22:08:06.353Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:778": {
+      "kind": "problem",
+      "id": "778",
+      "title": "Top Quartile Reward Score Filter",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/778",
+      "path": "problems/0778-top-quartile-reward-score-filter",
+      "first_solved_at": "2026-06-30T02:43:24.586Z",
+      "last_pushed_at": "2026-06-30T02:43:24.586Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
