@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:31:02.145Z",
+  "generated_at": "2026-12-03T17:31:05.352Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1222,6 +1222,19 @@
       "last_pushed_at": "2026-06-30T02:43:24.586Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:281": {
+      "kind": "problem",
+      "id": "281",
+      "title": "Implement Polynomial Kernel Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/281",
+      "path": "problems/0281-implement-polynomial-kernel-function",
+      "first_solved_at": "2026-07-01T02:44:04.620Z",
+      "last_pushed_at": "2026-07-01T02:44:04.620Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
