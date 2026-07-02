@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:31:05.352Z",
+  "generated_at": "2026-12-03T17:31:08.303Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1235,6 +1235,19 @@
       "last_pushed_at": "2026-07-01T02:44:04.620Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:794": {
+      "kind": "problem",
+      "id": "794",
+      "title": "Combined RM and LLM Quality Filter",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/794",
+      "path": "problems/0794-combined-rm-and-llm-quality-filter",
+      "first_solved_at": "2026-07-02T00:32:43.901Z",
+      "last_pushed_at": "2026-07-02T00:32:43.901Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
