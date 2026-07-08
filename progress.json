@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:31:14.407Z",
+  "generated_at": "2026-12-03T17:31:17.485Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1274,6 +1274,32 @@
       "last_pushed_at": "2026-07-07T20:42:44.335Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:1058": {
+      "kind": "problem",
+      "id": "1058",
+      "title": "Random Train/Validation/Test Split with Shuffling",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1058",
+      "path": "problems/1058-random-train-validation-test-split-with-shuffling",
+      "first_solved_at": "2026-07-08T16:23:24.498Z",
+      "last_pushed_at": "2026-07-08T16:23:24.498Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:1072": {
+      "kind": "problem",
+      "id": "1072",
+      "title": "Pairwise Cosine Similarity Matrix",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1072",
+      "path": "problems/1072-pairwise-cosine-similarity-matrix",
+      "first_solved_at": "2026-07-08T21:08:38.601Z",
+      "last_pushed_at": "2026-07-08T21:08:38.601Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
