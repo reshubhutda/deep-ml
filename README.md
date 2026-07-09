@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**100** solved · 100 problems · 0 labs · 0 math · 0 intuition
+**101** solved · 101 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -43,6 +43,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Data Collection from Procedurally Generated RL Environments](https://www.deep-ml.com/problems/722) | easy | 2026-06-28 | [solution](problems/0722-data-collection-from-procedurally-generated-rl-environments) |
 | [Detect Overfitting or Underfitting](https://www.deep-ml.com/problems/86) | easy | 2026-05-26 | [solution](problems/0086-detect-overfitting-or-underfitting) |
 | [Early Stopping with Patience](https://www.deep-ml.com/problems/913) | easy | 2026-06-03 | [solution](problems/0913-early-stopping-with-patience) |
+| [Empirical Probability Mass Function (PMF)](https://www.deep-ml.com/problems/184) | easy | 2026-07-09 | [solution](problems/0184-empirical-probability-mass-function-pmf) |
 | [ExponentialLR Learning Rate Scheduler](https://www.deep-ml.com/problems/154) | easy | 2026-06-11 | [solution](problems/0154-exponentiallr-learning-rate-scheduler) |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-02-15 | [solution](problems/0016-feature-scaling-implementation) |
 | [Generate a Confusion Matrix for Binary Classification](https://www.deep-ml.com/problems/75) | easy | 2026-05-26 | [solution](problems/0075-generate-a-confusion-matrix-for-binary-classification) |
