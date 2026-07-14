@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:31:26.858Z",
+  "generated_at": "2026-12-03T17:31:29.861Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1339,6 +1339,32 @@
       "last_pushed_at": "2026-07-13T20:39:11.397Z",
       "language": "python",
       "lines": 25
+    },
+    "lab:18": {
+      "kind": "lab",
+      "id": "18",
+      "title": "Train a Linear Regression Model",
+      "difficulty": "easy",
+      "category": "Regression",
+      "url": "https://www.deep-ml.com/labs/18",
+      "path": "labs/0018-train-a-linear-regression-model",
+      "first_solved_at": "2026-07-14T04:41:05.883Z",
+      "last_pushed_at": "2026-07-14T04:41:05.883Z",
+      "language": "python",
+      "lines": 36
+    },
+    "problem:238": {
+      "kind": "problem",
+      "id": "238",
+      "title": "Flip an Image Horizontally or Vertically",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/238",
+      "path": "problems/0238-flip-an-image-horizontally-or-vertically",
+      "first_solved_at": "2026-07-14T20:12:49.641Z",
+      "last_pushed_at": "2026-07-14T20:12:49.641Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
