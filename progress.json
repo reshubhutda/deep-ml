@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:31:39.378Z",
+  "generated_at": "2026-12-03T17:31:42.300Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1417,6 +1417,32 @@
       "last_pushed_at": "2026-07-17T17:17:22.124Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:102": {
+      "kind": "problem",
+      "id": "102",
+      "title": "Implement the Swish Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/102",
+      "path": "problems/0102-implement-the-swish-activation-function",
+      "first_solved_at": "2026-07-18T13:43:02.868Z",
+      "last_pushed_at": "2026-07-18T13:43:02.868Z",
+      "language": "python",
+      "lines": 15
+    },
+    "problem:103": {
+      "kind": "problem",
+      "id": "103",
+      "title": "Implement the SELU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/103",
+      "path": "problems/0103-implement-the-selu-activation-function",
+      "first_solved_at": "2026-07-18T14:13:06.665Z",
+      "last_pushed_at": "2026-07-18T14:13:06.665Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
