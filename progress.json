@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:31:42.300Z",
+  "generated_at": "2026-12-03T17:31:45.297Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1443,6 +1443,19 @@
       "last_pushed_at": "2026-07-18T14:13:06.665Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:113": {
+      "kind": "problem",
+      "id": "113",
+      "title": "Implement a Simple Residual Block with Shortcut Connection",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/113",
+      "path": "problems/0113-implement-a-simple-residual-block-with-shortcut-connection",
+      "first_solved_at": "2026-07-21T04:11:24.114Z",
+      "last_pushed_at": "2026-07-21T04:11:24.114Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
