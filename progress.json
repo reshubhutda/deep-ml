@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:31:59.753Z",
+  "generated_at": "2026-12-03T17:32:02.898Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1534,6 +1534,32 @@
       "last_pushed_at": "2026-08-03T17:54:26.859Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:148": {
+      "kind": "problem",
+      "id": "148",
+      "title": "Adamax Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/148",
+      "path": "problems/0148-adamax-optimizer",
+      "first_solved_at": "2026-08-05T07:13:53.532Z",
+      "last_pushed_at": "2026-08-05T07:13:53.532Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:150": {
+      "kind": "problem",
+      "id": "150",
+      "title": "Nesterov Accelerated Gradient Optimizer",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/150",
+      "path": "problems/0150-nesterov-accelerated-gradient-optimizer",
+      "first_solved_at": "2026-08-05T23:32:29.959Z",
+      "last_pushed_at": "2026-08-05T23:32:29.959Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
