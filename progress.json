@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:32:08.965Z",
+  "generated_at": "2026-12-03T17:32:12.073Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1586,6 +1586,19 @@
       "last_pushed_at": "2026-08-11T22:35:17.583Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:216": {
+      "kind": "problem",
+      "id": "216",
+      "title": "Thanksgiving Feast Predictor: Softmax for Dish Selection",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/216",
+      "path": "problems/0216-thanksgiving-feast-predictor-softmax-for-dish-selection",
+      "first_solved_at": "2026-08-12T04:57:30.306Z",
+      "last_pushed_at": "2026-08-12T04:57:30.306Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
