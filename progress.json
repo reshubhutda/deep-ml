@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:32:14.948Z",
+  "generated_at": "2026-12-03T17:32:17.824Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1612,6 +1612,32 @@
       "last_pushed_at": "2026-08-13T20:33:20.779Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:262": {
+      "kind": "problem",
+      "id": "262",
+      "title": "Implement the Mish Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/262",
+      "path": "problems/0262-implement-the-mish-activation-function",
+      "first_solved_at": "2026-08-18T03:49:52.615Z",
+      "last_pushed_at": "2026-08-18T03:49:52.615Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:263": {
+      "kind": "problem",
+      "id": "263",
+      "title": "Implement Binary Cross-Entropy Loss",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/263",
+      "path": "problems/0263-implement-binary-cross-entropy-loss",
+      "first_solved_at": "2026-08-18T22:05:56.017Z",
+      "last_pushed_at": "2026-08-18T22:05:56.017Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
