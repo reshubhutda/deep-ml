@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:32:30.068Z",
+  "generated_at": "2026-12-03T17:32:32.677Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1716,6 +1716,19 @@
       "last_pushed_at": "2026-08-29T13:31:08.115Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:371": {
+      "kind": "problem",
+      "id": "371",
+      "title": "Calculate Number of Parameters in Neural Network",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/371",
+      "path": "problems/0371-calculate-number-of-parameters-in-neural-network",
+      "first_solved_at": "2026-08-31T15:53:19.252Z",
+      "last_pushed_at": "2026-08-31T15:53:19.252Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
