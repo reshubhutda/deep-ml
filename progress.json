@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:32:35.501Z",
+  "generated_at": "2026-12-03T17:32:38.415Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1742,6 +1742,19 @@
       "last_pushed_at": "2026-09-04T14:09:44.116Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:373": {
+      "kind": "problem",
+      "id": "373",
+      "title": "Implement the Square ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/373",
+      "path": "problems/0373-implement-the-square-relu-activation-function",
+      "first_solved_at": "2026-09-07T16:55:22.755Z",
+      "last_pushed_at": "2026-09-07T16:55:22.755Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
