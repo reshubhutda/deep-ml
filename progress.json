@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:32:38.415Z",
+  "generated_at": "2026-12-03T17:32:41.320Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1755,6 +1755,19 @@
       "last_pushed_at": "2026-09-07T16:55:22.755Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:374": {
+      "kind": "problem",
+      "id": "374",
+      "title": "Character-Level Tokenizer (stoi/itos/BOS)",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/374",
+      "path": "problems/0374-character-level-tokenizer-stoi-itos-bos",
+      "first_solved_at": "2026-09-08T00:45:51.306Z",
+      "last_pushed_at": "2026-09-08T00:45:51.306Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
