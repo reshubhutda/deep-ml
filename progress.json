@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:32:41.320Z",
+  "generated_at": "2026-12-03T17:32:44.066Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1768,6 +1768,19 @@
       "last_pushed_at": "2026-09-08T00:45:51.306Z",
       "language": "python",
       "lines": 37
+    },
+    "problem:442": {
+      "kind": "problem",
+      "id": "442",
+      "title": "VLM Visual Token Count from Image Resolution and Patch Size",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/442",
+      "path": "problems/0442-vlm-visual-token-count-from-image-resolution-and-patch-size",
+      "first_solved_at": "2026-09-16T04:07:47.840Z",
+      "last_pushed_at": "2026-09-16T04:07:47.840Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }
