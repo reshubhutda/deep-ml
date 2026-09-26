@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:32:47.107Z",
+  "generated_at": "2026-12-03T17:32:50.091Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1794,6 +1794,19 @@
       "last_pushed_at": "2026-09-22T03:32:12.515Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:460": {
+      "kind": "problem",
+      "id": "460",
+      "title": "First Frame Anchor Noise Injection",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/460",
+      "path": "problems/0460-first-frame-anchor-noise-injection",
+      "first_solved_at": "2026-09-26T15:12:12.765Z",
+      "last_pushed_at": "2026-09-26T15:12:12.765Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
