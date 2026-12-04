@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:54:32.656Z",
+  "generated_at": "2026-12-04T20:23:37.403Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1271,7 +1271,7 @@
       "url": "https://www.deep-ml.com/problems/1057",
       "path": "problems/1057-balance-dataset-via-undersampling",
       "first_solved_at": "2026-07-07T20:42:44.335Z",
-      "last_pushed_at": "2026-07-07T20:42:44.335Z",
+      "last_pushed_at": "2026-12-04T20:23:36.587Z",
       "language": "python",
       "lines": 29
     },
