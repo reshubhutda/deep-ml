@@ -11,7 +11,7 @@ def mae(y_true, y_pred):
     Returns:
         float: Mean Absolute Error
     """
-    # Your code here
+    # Your code 
     y_true = y_true.flatten()
     y_pred = y_pred.flatten()
     abs_difference = sum(np.abs(y_true - y_pred))
