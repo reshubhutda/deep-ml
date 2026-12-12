@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:56:27.063Z",
+  "generated_at": "2026-12-12T15:08:24.041Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1898,6 +1898,19 @@
       "last_pushed_at": "2026-12-12T02:56:26.438Z",
       "language": "python",
       "lines": 15
+    },
+    "intuition:both-lights-green": {
+      "kind": "intuition",
+      "id": "both-lights-green",
+      "title": "Both lights green",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/both-lights-green",
+      "path": "intuition/both-lights-green-both-lights-green",
+      "first_solved_at": "2026-12-12T15:08:23.698Z",
+      "last_pushed_at": "2026-12-12T15:08:23.698Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
