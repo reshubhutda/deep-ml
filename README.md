@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**147** solved · 142 problems · 1 labs · 0 math · 4 intuition
+**148** solved · 142 problems · 1 labs · 0 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -169,6 +169,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-08 | [solution](intuition/fair-share-fair-share) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-11 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-12 | [solution](intuition/switch-or-stay-switch-or-stay) |
+| [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-12 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
 
