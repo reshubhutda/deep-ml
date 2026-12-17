@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**149** solved · 142 problems · 1 labs · 0 math · 6 intuition
+**150** solved · 142 problems · 1 labs · 0 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -170,6 +170,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-11 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-12 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-13 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
+| [Two clues](https://www.deep-ml.com/intuition/two-clues) | easy | 2026-12-17 | [solution](intuition/two-clues-two-clues) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-12 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
