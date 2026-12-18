@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**150** solved · 142 problems · 1 labs · 0 math · 7 intuition
+**151** solved · 142 problems · 1 labs · 1 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -160,6 +160,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Train a Linear Regression Model](https://www.deep-ml.com/labs/18) | easy | 2026-07-14 | [solution](labs/0018-train-a-linear-regression-model) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Odds, Log-Odds, and Reading Logistic Coefficients](https://www.deep-ml.com/math-problems/90) | easy | 2026-12-18 | [solution](math/0090-odds-log-odds-and-reading-logistic-coefficients) |
 
 ## Intuition
 
