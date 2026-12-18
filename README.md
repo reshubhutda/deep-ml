@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**151** solved · 142 problems · 1 labs · 1 math · 7 intuition
+**152** solved · 143 problems · 1 labs · 1 math · 7 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -118,6 +118,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Momentum Optimizer](https://www.deep-ml.com/problems/146) | easy | 2026-08-03 | [solution](problems/0146-momentum-optimizer) |
 | [Nesterov Accelerated Gradient Optimizer](https://www.deep-ml.com/problems/150) | easy | 2026-08-05 | [solution](problems/0150-nesterov-accelerated-gradient-optimizer) |
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-05-13 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
+| [One-vs-Rest and One-vs-One Score Aggregation](https://www.deep-ml.com/problems/1380) | easy | 2026-12-18 | [solution](problems/1380-one-vs-rest-and-one-vs-one-score-aggregation) |
 | [Pairwise Cosine Similarity Matrix](https://www.deep-ml.com/problems/1072) | easy | 2026-07-08 | [solution](problems/1072-pairwise-cosine-similarity-matrix) |
 | [Prefix Cache Hit Rate Calculator](https://www.deep-ml.com/problems/434) | easy | 2026-06-22 | [solution](problems/0434-prefix-cache-hit-rate-calculator) |
 | [Quality Filtering with Rejection Sampling](https://www.deep-ml.com/problems/508) | easy | 2026-06-24 | [solution](problems/0508-quality-filtering-with-rejection-sampling) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:41:59.792Z",
+  "generated_at": "2026-12-18T04:31:45.406Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1961,6 +1961,19 @@
       "path": "math/0090-odds-log-odds-and-reading-logistic-coefficients",
       "first_solved_at": "2026-12-18T00:41:59.019Z",
       "last_pushed_at": "2026-12-18T00:41:59.019Z"
+    },
+    "problem:1380": {
+      "kind": "problem",
+      "id": "1380",
+      "title": "One-vs-Rest and One-vs-One Score Aggregation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1380",
+      "path": "problems/1380-one-vs-rest-and-one-vs-one-score-aggregation",
+      "first_solved_at": "2026-12-18T04:31:44.654Z",
+      "last_pushed_at": "2026-12-18T04:31:44.654Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
